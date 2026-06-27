@@ -1,0 +1,20 @@
+[Script Info]
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H000000FF,&H80000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,10,10,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.84,Default,,0,0,0,,Once a of forces
+Dialogue: 0,0:00:01.84,0:00:03.84,Default,,0,0,0,,loyal to dictator Saddam
+Dialogue: 0,0:00:03.84,0:00:05.84,Default,,0,0,0,,the city of Tikrit
+Dialogue: 0,0:00:05.84,0:00:07.44,Default,,0,0,0,,here in Iraq is
+Dialogue: 0,0:00:07.44,0:00:08.72,Default,,0,0,0,,now firmly under the
+Dialogue: 0,0:00:08.72,0:00:09.76,Default,,0,0,0,,of forces.
+Dialogue: 0,0:00:10.37,0:00:12.13,Default,,0,0,0,,Or is it? These
+Dialogue: 0,0:00:12.13,0:00:13.81,Default,,0,0,0,,of the Iraqi movement
+Dialogue: 0,0:00:13.81,0:00:15.81,Default,,0,0,0,,still loyal to Saddam
+Dialogue: 0,0:00:15.81,0:00:16.61,Default,,0,0,0,,think

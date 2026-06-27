@@ -1,0 +1,374 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019f047a-fb9c-7b53-a56e-e27e4bdbec60",
+    "sha256": "7837f318badc345eab03a477e74a897eb141d3e639cfe6d024ffe049bb7712a1",
+    "created": "2026-06-26T15:09:57.022Z",
+    "duration": 16.584,
+    "channels": 1,
+    "models": ["2187e11a-3532-4498-b076-81fa530bdd49"],
+    "model_info": {
+      "2187e11a-3532-4498-b076-81fa530bdd49": {
+        "name": "general-nova-3",
+        "version": "2025-07-31.0",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Once a stronghold of forces loyal to captured dictator Saddam Hussein, the city of Tikrit here in Northern Iraq is now firmly under the control of American forces. Or is it? These members of the Iraqi resistance movement still loyal to Saddam Hussein, think otherwise.",
+            "confidence": 0.99902344,
+            "words": [
+              {
+                "word": "once",
+                "start": 0,
+                "end": 0.48,
+                "confidence": 0.99902344,
+                "punctuated_word": "Once"
+              },
+              {
+                "word": "a",
+                "start": 0.48,
+                "end": 0.71999997,
+                "confidence": 0.9863281,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "stronghold",
+                "start": 0.71999997,
+                "end": 1.1999999,
+                "confidence": 0.9959717,
+                "punctuated_word": "stronghold"
+              },
+              {
+                "word": "of",
+                "start": 1.1999999,
+                "end": 1.4399999,
+                "confidence": 0.9941406,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "forces",
+                "start": 1.4399999,
+                "end": 1.8399999,
+                "confidence": 0.99316406,
+                "punctuated_word": "forces"
+              },
+              {
+                "word": "loyal",
+                "start": 1.8399999,
+                "end": 2.24,
+                "confidence": 1,
+                "punctuated_word": "loyal"
+              },
+              {
+                "word": "to",
+                "start": 2.24,
+                "end": 2.48,
+                "confidence": 1,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "captured",
+                "start": 2.48,
+                "end": 2.8,
+                "confidence": 0.88964844,
+                "punctuated_word": "captured"
+              },
+              {
+                "word": "dictator",
+                "start": 2.8,
+                "end": 3.36,
+                "confidence": 0.9975586,
+                "punctuated_word": "dictator"
+              },
+              {
+                "word": "saddam",
+                "start": 3.36,
+                "end": 3.84,
+                "confidence": 0.9923503,
+                "punctuated_word": "Saddam"
+              },
+              {
+                "word": "hussein",
+                "start": 3.84,
+                "end": 4.64,
+                "confidence": 0.998291,
+                "punctuated_word": "Hussein,"
+              },
+              {
+                "word": "the",
+                "start": 4.64,
+                "end": 4.7999997,
+                "confidence": 0.99902344,
+                "punctuated_word": "the"
+              },
+              {
+                "word": "city",
+                "start": 4.7999997,
+                "end": 5.04,
+                "confidence": 0.9951172,
+                "punctuated_word": "city"
+              },
+              {
+                "word": "of",
+                "start": 5.04,
+                "end": 5.2,
+                "confidence": 1,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "tikrit",
+                "start": 5.2,
+                "end": 5.8399997,
+                "confidence": 0.92944336,
+                "punctuated_word": "Tikrit"
+              },
+              {
+                "word": "here",
+                "start": 5.8399997,
+                "end": 6.16,
+                "confidence": 0.72558594,
+                "punctuated_word": "here"
+              },
+              {
+                "word": "in",
+                "start": 6.16,
+                "end": 6.3199997,
+                "confidence": 0.99902344,
+                "punctuated_word": "in"
+              },
+              {
+                "word": "northern",
+                "start": 6.3199997,
+                "end": 6.56,
+                "confidence": 0.65478516,
+                "punctuated_word": "Northern"
+              },
+              {
+                "word": "iraq",
+                "start": 6.56,
+                "end": 7.12,
+                "confidence": 1,
+                "punctuated_word": "Iraq"
+              },
+              {
+                "word": "is",
+                "start": 7.12,
+                "end": 7.44,
+                "confidence": 0.9902344,
+                "punctuated_word": "is"
+              },
+              {
+                "word": "now",
+                "start": 7.44,
+                "end": 7.6,
+                "confidence": 1,
+                "punctuated_word": "now"
+              },
+              {
+                "word": "firmly",
+                "start": 7.6,
+                "end": 8,
+                "confidence": 1,
+                "punctuated_word": "firmly"
+              },
+              {
+                "word": "under",
+                "start": 8,
+                "end": 8.24,
+                "confidence": 1,
+                "punctuated_word": "under"
+              },
+              {
+                "word": "the",
+                "start": 8.24,
+                "end": 8.4,
+                "confidence": 0.99902344,
+                "punctuated_word": "the"
+              },
+              {
+                "word": "control",
+                "start": 8.4,
+                "end": 8.72,
+                "confidence": 1,
+                "punctuated_word": "control"
+              },
+              {
+                "word": "of",
+                "start": 8.72,
+                "end": 8.88,
+                "confidence": 1,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "american",
+                "start": 8.88,
+                "end": 9.36,
+                "confidence": 1,
+                "punctuated_word": "American"
+              },
+              {
+                "word": "forces",
+                "start": 9.36,
+                "end": 9.76,
+                "confidence": 0.90966797,
+                "punctuated_word": "forces."
+              },
+              {
+                "word": "or",
+                "start": 10.3689375,
+                "end": 10.608937,
+                "confidence": 0.99902344,
+                "punctuated_word": "Or"
+              },
+              {
+                "word": "is",
+                "start": 10.608937,
+                "end": 10.928938,
+                "confidence": 0.9980469,
+                "punctuated_word": "is"
+              },
+              {
+                "word": "it",
+                "start": 10.928938,
+                "end": 11.328938,
+                "confidence": 0.9975586,
+                "punctuated_word": "it?"
+              },
+              {
+                "word": "these",
+                "start": 11.488937,
+                "end": 11.808937,
+                "confidence": 1,
+                "punctuated_word": "These"
+              },
+              {
+                "word": "members",
+                "start": 11.808937,
+                "end": 12.128938,
+                "confidence": 1,
+                "punctuated_word": "members"
+              },
+              {
+                "word": "of",
+                "start": 12.128938,
+                "end": 12.288938,
+                "confidence": 1,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "the",
+                "start": 12.288938,
+                "end": 12.3689375,
+                "confidence": 1,
+                "punctuated_word": "the"
+              },
+              {
+                "word": "iraqi",
+                "start": 12.3689375,
+                "end": 12.848938,
+                "confidence": 1,
+                "punctuated_word": "Iraqi"
+              },
+              {
+                "word": "resistance",
+                "start": 12.848938,
+                "end": 13.248938,
+                "confidence": 0.92578125,
+                "punctuated_word": "resistance"
+              },
+              {
+                "word": "movement",
+                "start": 13.248938,
+                "end": 13.808937,
+                "confidence": 0.99902344,
+                "punctuated_word": "movement"
+              },
+              {
+                "word": "still",
+                "start": 13.808937,
+                "end": 14.208938,
+                "confidence": 0.53564453,
+                "punctuated_word": "still"
+              },
+              {
+                "word": "loyal",
+                "start": 14.208938,
+                "end": 14.448937,
+                "confidence": 1,
+                "punctuated_word": "loyal"
+              },
+              {
+                "word": "to",
+                "start": 14.448937,
+                "end": 14.688938,
+                "confidence": 1,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "saddam",
+                "start": 14.688938,
+                "end": 15.088938,
+                "confidence": 0.9996745,
+                "punctuated_word": "Saddam"
+              },
+              {
+                "word": "hussein",
+                "start": 15.088938,
+                "end": 15.808937,
+                "confidence": 0.864563,
+                "punctuated_word": "Hussein,"
+              },
+              {
+                "word": "think",
+                "start": 15.808937,
+                "end": 16.048937,
+                "confidence": 0.9980469,
+                "punctuated_word": "think"
+              },
+              {
+                "word": "otherwise",
+                "start": 16.048937,
+                "end": 16.608936,
+                "confidence": 0.810791,
+                "punctuated_word": "otherwise."
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nOnce a stronghold of forces loyal to captured dictator Saddam Hussein, the city of Tikrit here in Northern Iraq is now firmly under the control of American forces. Or is it? These members of the Iraqi resistance movement still loyal to Saddam Hussein, think otherwise.",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "Once a stronghold of forces loyal to captured dictator Saddam Hussein, the city of Tikrit here in Northern Iraq is now firmly under the control of American forces.",
+                      "start": 0,
+                      "end": 9.76
+                    },
+                    {
+                      "text": "Or is it?",
+                      "start": 10.3689375,
+                      "end": 11.328938
+                    },
+                    {
+                      "text": "These members of the Iraqi resistance movement still loyal to Saddam Hussein, think otherwise.",
+                      "start": 11.488937,
+                      "end": 16.608936
+                    }
+                  ],
+                  "num_words": 45,
+                  "start": 0,
+                  "end": 16.608936
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
