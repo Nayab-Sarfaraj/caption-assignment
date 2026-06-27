@@ -60,6 +60,14 @@ const HeroText: React.FC<{segment: CaptionSegment; fps: number; frame: number}> 
   const display = typedWords(fullWord, framesSinceStart);
   return (
     <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 80}}>
+      <svg width="0" height="0" style={{position: 'absolute'}}>
+        <defs>
+          <filter id="rough-text" x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="4" seed="5" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+        </defs>
+      </svg>
       <div style={{
         fontSize: 230,
         fontWeight: 700,
@@ -70,6 +78,7 @@ const HeroText: React.FC<{segment: CaptionSegment; fps: number; frame: number}> 
         lineHeight: 1,
         textAlign: 'center',
         letterSpacing: -2,
+        filter: 'url(#rough-text)',
       }}>
         {display}
       </div>
