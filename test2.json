@@ -1,0 +1,592 @@
+[
+  {
+    "word": "as",
+    "start": 0.06,
+    "end": 0.26
+  },
+  {
+    "word": "you",
+    "start": 0.26,
+    "end": 0.52
+  },
+  {
+    "word": "are",
+    "start": 0.52,
+    "end": 0.65999997
+  },
+  {
+    "word": "talking",
+    "start": 0.65999997,
+    "end": 0.85999995
+  },
+  {
+    "word": "about",
+    "start": 0.85999995,
+    "end": 1.0799999
+  },
+  {
+    "word": "mr",
+    "start": 1.0799999,
+    "end": 1.22
+  },
+  {
+    "word": "shantum",
+    "start": 1.22,
+    "end": 1.72
+  },
+  {
+    "word": "i",
+    "start": 1.9799999,
+    "end": 2.2
+  },
+  {
+    "word": "feel",
+    "start": 2.2,
+    "end": 2.54
+  },
+  {
+    "word": "that",
+    "start": 2.54,
+    "end": 3.04
+  },
+  {
+    "word": "the",
+    "start": 4.9,
+    "end": 5.02
+  },
+  {
+    "word": "history",
+    "start": 5.02,
+    "end": 5.52
+  },
+  {
+    "word": "that",
+    "start": 5.54,
+    "end": 5.62
+  },
+  {
+    "word": "we",
+    "start": 5.62,
+    "end": 5.98
+  },
+  {
+    "word": "have",
+    "start": 5.98,
+    "end": 6.02
+  },
+  {
+    "word": "been",
+    "start": 6.02,
+    "end": 6.12
+  },
+  {
+    "word": "taught",
+    "start": 6.12,
+    "end": 6.22
+  },
+  {
+    "word": "in",
+    "start": 6.22,
+    "end": 6.2599998
+  },
+  {
+    "word": "our",
+    "start": 6.2599998,
+    "end": 6.3799996
+  },
+  {
+    "word": "time",
+    "start": 6.3799996,
+    "end": 6.8799996
+  },
+  {
+    "word": "and",
+    "start": 6.8999996,
+    "end": 7.12
+  },
+  {
+    "word": "today",
+    "start": 7.12,
+    "end": 7.54
+  },
+  {
+    "word": "books",
+    "start": 7.54,
+    "end": 7.8599997
+  },
+  {
+    "word": "are",
+    "start": 7.8599997,
+    "end": 8.0199995
+  },
+  {
+    "word": "changing",
+    "start": 8.0199995,
+    "end": 8.5199995
+  },
+  {
+    "word": "curriculum",
+    "start": 8.96,
+    "end": 9.46
+  },
+  {
+    "word": "post-independence",
+    "start": 10.08,
+    "end": 10.58
+  },
+  {
+    "word": "has",
+    "start": 11.2,
+    "end": 11.28
+  },
+  {
+    "word": "not",
+    "start": 11.28,
+    "end": 11.78
+  },
+  {
+    "word": "changed",
+    "start": 11.88,
+    "end": 12.04
+  },
+  {
+    "word": "for",
+    "start": 12.04,
+    "end": 12.32
+  },
+  {
+    "word": "so",
+    "start": 12.32,
+    "end": 12.44
+  },
+  {
+    "word": "many",
+    "start": 12.44,
+    "end": 12.5199995
+  },
+  {
+    "word": "years",
+    "start": 12.5199995,
+    "end": 13.0199995
+  },
+  {
+    "word": "now",
+    "start": 13.24,
+    "end": 13.74
+  },
+  {
+    "word": "this",
+    "start": 14.16,
+    "end": 14.5199995
+  },
+  {
+    "word": "new",
+    "start": 14.5199995,
+    "end": 14.759999
+  },
+  {
+    "word": "education",
+    "start": 14.759999,
+    "end": 15.259999
+  },
+  {
+    "word": "policy",
+    "start": 15.28,
+    "end": 15.54
+  },
+  {
+    "word": "has",
+    "start": 15.54,
+    "end": 15.62
+  },
+  {
+    "word": "been",
+    "start": 15.62,
+    "end": 15.639999
+  },
+  {
+    "word": "made",
+    "start": 15.639999,
+    "end": 16.02
+  },
+  {
+    "word": "so",
+    "start": 16.02,
+    "end": 16.1
+  },
+  {
+    "word": "it",
+    "start": 16.1,
+    "end": 16.359999
+  },
+  {
+    "word": "is",
+    "start": 16.359999,
+    "end": 16.619999
+  },
+  {
+    "word": "changing",
+    "start": 16.619999,
+    "end": 17.119999
+  },
+  {
+    "word": "you",
+    "start": 17.619999,
+    "end": 17.88
+  },
+  {
+    "word": "don't",
+    "start": 17.88,
+    "end": 18.22
+  },
+  {
+    "word": "think",
+    "start": 18.22,
+    "end": 18.42
+  },
+  {
+    "word": "that",
+    "start": 18.42,
+    "end": 18.92
+  },
+  {
+    "word": "western",
+    "start": 19.24,
+    "end": 19.74
+  },
+  {
+    "word": "influence",
+    "start": 19.74,
+    "end": 20.24
+  },
+  {
+    "word": "that",
+    "start": 20.279999,
+    "end": 20.46
+  },
+  {
+    "word": "came",
+    "start": 20.46,
+    "end": 20.56
+  },
+  {
+    "word": "out",
+    "start": 20.56,
+    "end": 21.06
+  },
+  {
+    "word": "of",
+    "start": 21.4,
+    "end": 21.7
+  },
+  {
+    "word": "our",
+    "start": 21.7,
+    "end": 22.04
+  },
+  {
+    "word": "time",
+    "start": 22.04,
+    "end": 22.54
+  },
+  {
+    "word": "generations",
+    "start": 24,
+    "end": 24.3
+  },
+  {
+    "word": "came",
+    "start": 24.3,
+    "end": 24.38
+  },
+  {
+    "word": "out",
+    "start": 24.38,
+    "end": 24.460001
+  },
+  {
+    "word": "of",
+    "start": 24.460001,
+    "end": 24.54
+  },
+  {
+    "word": "our",
+    "start": 24.54,
+    "end": 24.64
+  },
+  {
+    "word": "time",
+    "start": 24.64,
+    "end": 25.099998
+  },
+  {
+    "word": "they",
+    "start": 25.099998,
+    "end": 25.439999
+  },
+  {
+    "word": "were",
+    "start": 25.439999,
+    "end": 25.599998
+  },
+  {
+    "word": "taught",
+    "start": 25.599998,
+    "end": 25.68
+  },
+  {
+    "word": "wrongly",
+    "start": 25.68,
+    "end": 26.18
+  },
+  {
+    "word": "and",
+    "start": 26.68,
+    "end": 26.92
+  },
+  {
+    "word": "their",
+    "start": 26.92,
+    "end": 27.2
+  },
+  {
+    "word": "mindset",
+    "start": 27.2,
+    "end": 27.7
+  },
+  {
+    "word": "was",
+    "start": 28.259998,
+    "end": 28.439999
+  },
+  {
+    "word": "still",
+    "start": 28.439999,
+    "end": 28.939999
+  },
+  {
+    "word": "kept",
+    "start": 29.099998,
+    "end": 29.46
+  },
+  {
+    "word": "so",
+    "start": 29.46,
+    "end": 29.619999
+  },
+  {
+    "word": "that",
+    "start": 29.619999,
+    "end": 29.759998
+  },
+  {
+    "word": "they",
+    "start": 29.759998,
+    "end": 30
+  },
+  {
+    "word": "could",
+    "start": 30,
+    "end": 30.16
+  },
+  {
+    "word": "work",
+    "start": 30.16,
+    "end": 30.32
+  },
+  {
+    "word": "on",
+    "start": 30.32,
+    "end": 30.36
+  },
+  {
+    "word": "slave",
+    "start": 30.36,
+    "end": 30.68
+  },
+  {
+    "word": "mindset",
+    "start": 30.68,
+    "end": 31.18
+  },
+  {
+    "word": "and",
+    "start": 45.06,
+    "end": 45.18
+  },
+  {
+    "word": "then",
+    "start": 45.18,
+    "end": 45.34
+  },
+  {
+    "word": "the",
+    "start": 45.34,
+    "end": 45.44
+  },
+  {
+    "word": "history",
+    "start": 45.44,
+    "end": 45.92
+  },
+  {
+    "word": "of",
+    "start": 45.92,
+    "end": 46.24
+  },
+  {
+    "word": "british",
+    "start": 46.24,
+    "end": 46.62
+  },
+  {
+    "word": "rulers",
+    "start": 46.62,
+    "end": 47.12
+  },
+  {
+    "word": "after",
+    "start": 48.08,
+    "end": 48.14
+  },
+  {
+    "word": "that",
+    "start": 48.14,
+    "end": 48.64
+  },
+  {
+    "word": "after",
+    "start": 48.74,
+    "end": 48.78
+  },
+  {
+    "word": "independence",
+    "start": 48.78,
+    "end": 49.28
+  },
+  {
+    "word": "we",
+    "start": 49.42,
+    "end": 49.58
+  },
+  {
+    "word": "thought",
+    "start": 49.58,
+    "end": 49.98
+  },
+  {
+    "word": "that",
+    "start": 49.98,
+    "end": 50.3
+  },
+  {
+    "word": "our",
+    "start": 50.3,
+    "end": 50.58
+  },
+  {
+    "word": "people",
+    "start": 50.58,
+    "end": 50.78
+  },
+  {
+    "word": "are",
+    "start": 50.78,
+    "end": 50.86
+  },
+  {
+    "word": "our",
+    "start": 50.86,
+    "end": 51.02
+  },
+  {
+    "word": "history",
+    "start": 51.02,
+    "end": 51.52
+  },
+  {
+    "word": "but",
+    "start": 52.06,
+    "end": 52.16
+  },
+  {
+    "word": "what",
+    "start": 52.16,
+    "end": 52.26
+  },
+  {
+    "word": "happened",
+    "start": 52.26,
+    "end": 52.4
+  },
+  {
+    "word": "is",
+    "start": 52.4,
+    "end": 52.54
+  },
+  {
+    "word": "that",
+    "start": 52.54,
+    "end": 52.78
+  },
+  {
+    "word": "our",
+    "start": 52.78,
+    "end": 53.28
+  },
+  {
+    "word": "starting",
+    "start": 53.5,
+    "end": 54
+  },
+  {
+    "word": "education",
+    "start": 54.739998,
+    "end": 55.239998
+  },
+  {
+    "word": "ministers",
+    "start": 55.28,
+    "end": 55.78
+  },
+  {
+    "word": "they",
+    "start": 56.48,
+    "end": 56.88
+  },
+  {
+    "word": "are",
+    "start": 56.88,
+    "end": 57.12
+  },
+  {
+    "word": "all",
+    "start": 57.12,
+    "end": 57.62
+  },
+  {
+    "word": "islamic",
+    "start": 58.52,
+    "end": 59.02
+  },
+  {
+    "word": "they",
+    "start": 59.46,
+    "end": 59.52
+  },
+  {
+    "word": "are",
+    "start": 59.52,
+    "end": 59.62
+  },
+  {
+    "word": "all",
+    "start": 59.62,
+    "end": 59.84
+  },
+  {
+    "word": "leftist",
+    "start": 59.84,
+    "end": 60.34
+  }
+]

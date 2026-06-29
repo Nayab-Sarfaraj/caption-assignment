@@ -18,9 +18,7 @@ const STOPWORDS = new Set([
  * with an LLM call if you want smarter per-sentence emphasis detection.
  */
 export function pickHeroWordCount(words: TranscriptWord[]): number {
-  if (words.length < 2) return 1;
-  const firstClean = words[0].word.toLowerCase().replace(/[^a-z']/g, '');
-  return STOPWORDS.has(firstClean) ? 2 : 1;
+  return words.length ? 1 : 0;
 }
 
 /**
@@ -59,6 +57,13 @@ export function groupWordsIntoSegments(
     current.push(word);
   }
   flush();
+
+  // Extend each segment's end to the next segment's start so no blank gaps
+  for (let i = 0; i < segments.length - 1; i++) {
+    if (segments[i + 1].start > segments[i].end) {
+      segments[i].end = segments[i + 1].start;
+    }
+  }
 
   return segments;
 }

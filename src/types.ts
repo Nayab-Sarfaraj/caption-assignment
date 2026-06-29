@@ -22,6 +22,6 @@ export interface CaptionVideoProps {
   videoDuration?: number;
   videoFps?: number;
   captionMode?: 'hero-only' | 'plain-only' | 'full';
-  captionStyle?: 'default' | 'luxury';
+  captionStyle?: 'default' | 'luxury' | 'karaoke' | 'split' | 'luxury-split' | 'red-split';
   [key: string]: unknown;
 }
